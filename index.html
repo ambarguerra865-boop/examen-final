@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema Nervioso - Grado 6</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-left">
+            <button onclick="mostrarContenido('inicio')" data-lang-key="btnInicio">Inicio</button>
+            <button onclick="mostrarContenido('calendario')" data-lang-key="btnCalendario">Calendario</button>
+            <button onclick="mostrarContenido('archivo')" data-lang-key="btnArchivo">Archivo</button>
+            <button onclick="mostrarContenido('configuracion')" data-lang-key="btnConfiguracion">Configuración</button>
+        </div>
+        <div class="nav-right">
+            <button onclick="mostrarContenido('agregar')" data-lang-key="btnAgregar">Agregar</button>
+            <button onclick="mostrarContenido('apps')" data-lang-key="btnApps">Apps</button>
+            <button onclick="mostrarContenido('perfil')" data-lang-key="btnPerfil">Perfil</button>
+        </div>
+    </header>
+
+    <main id="contenido-principal">
+        <div id="inicio" class="seccion-contenido activo">
+            <h2 data-lang-key="tituloInicio"></h2>
+            <p data-lang-key="pInicio1"></p>
+            <p data-lang-key="pInicio2"></p>
+            <img src="https://png.pngtree.com/thumb_back/fw800/background/20220615/pngtree-the-human-nervous-system-3d-medical-emporium-science-limbic-photo-image_47120920.jpg" alt="Bienvenida al Sistema Nervioso">
+        </div>
+
+        <div id="calendario" class="seccion-contenido">
+            <h2 data-lang-key="tituloCalendario"></h2>
+            <p data-lang-key="pCalendario"></p>
+            <div class="agenda">
+                <div class="dia">
+                    <h3 data-lang-key="dia1Titulo"></h3>
+                    <p data-lang-key="dia1Contenido"></p>
+                </div>
+                <div class="dia">
+                    <h3 data-lang-key="dia2Titulo"></h3>
+                    <p data-lang-key="dia2Contenido"></p>
+                </div>
+                <div class="dia">
+                    <h3 data-lang-key="dia3Titulo"></h3>
+                    <p data-lang-key="dia3Contenido"></p>
+                </div>
+                <div class="dia">
+                    <h3 data-lang-key="dia4Titulo"></h3>
+                    <p data-lang-key="dia4Contenido"></p>
+                </div>
+                <div class="dia">
+                    <h3 data-lang-key="dia5Titulo"></h3>
+                    <p data-lang-key="dia5Contenido"></p>
+                </div>
+            </div>
+        </div>
+
+        <div id="archivo" class="seccion-contenido">
+            <h2 data-lang-key="tituloArchivo"></h2>
+            <p data-lang-key="pArchivo"></p>
+
+            <h3>Videos Educativos</h3>
+            <div class="recurso-item">
+                <h4 data-lang-key="video1Titulo"></h4>
+                <iframe width="560" height="315" src="https://youtu.be/lXoLoeSwivI?si=pQd8xqUCsoUpgsR9" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                <p data-lang-key="video1Desc"></p>
+            </div>
+            <div class="recurso-item">
+                <h4 data-lang-key="video2Titulo"></h4>
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/H4Wk5rgL204" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                <p data-lang-key="video2Desc"></p>
+            </div>
+
+            <h3>Actividades Interactivas</h3>
+            <div class="recurso-item">
+                <h4 data-lang-key="actividad1Titulo"></h4>
+                <p data-lang-key="actividad1Desc"></p>
+                <a href="https://es.liveworksheets.com/worksheets/ciencias_naturales/el_cuerpo_humano/El_sistema_nervioso_mc1957648pc" target="_blank" class="btn-recurso" data-lang-key="actividad1Boton"></a>
+            </div>
+            <div class="recurso-item">
+                <h4 data-lang-key="actividad2Titulo"></h4>
+                <p data-lang-key="actividad2Desc"></p>
+                <a href="https://wordwall.net/es/resource/52671946/sistema-nervioso-relacionar-parejas" target="_blank" class="btn-recurso" data-lang-key="actividad2Boton"></a>
+            </div>
+        </div>
+
+        <div id="configuracion" class="seccion-contenido">
+            <h2 data-lang-key="tituloConfiguracion"></h2>
+            <p data-lang-key="pConfiguracion"></p>
+            <div class="idioma-selector">
+                <p data-lang-key="seleccionarIdioma"></p>
+                <button onclick="cambiarIdioma('es')" class="btn-idioma" data-lang-key="btnEs"></button>
+                <button onclick="cambiarIdioma('en')" class="btn-idioma" data-lang-key="btnEn"></button>
+            </div>
+            <p data-lang-key="mensajeConfiguracion"></p>
+        </div>
+
+        <div id="agregar" class="seccion-contenido">
+            <h2 data-lang-key="tituloAgregar"></h2>
+            <p data-lang-key="pAgregar1"></p>
+            <form id="uploadForm" action="#" method="post" enctype="multipart/form-data">
+                <label for="fileUpload" data-lang-key="labelFileUpload"></label>
+                <input type="file" id="fileUpload" name="studentFile" multiple>
+                <button type="submit" class="btn-recurso" data-lang-key="btnUploadSubmit"></button>
+            </form>
+        </div>
+
+        <div id="apps" class="seccion-contenido">
+            <h2 data-lang-key="tituloApps"></h2>
+            <p data-lang-key="pApps"></p>
+            <ul>
+                <li>
+                    <strong data-lang-key="app1Nombre"></strong> <img src="https://placehold.co/60x60/ADD8E6/FFFFFF/png?text=APP+1" alt="Icono de una aplicación genérica" class="app-icon">
+                    <a href="https://www.healthline.com/human-body-maps" target="_blank" class="btn-recurso" data-lang-key="app1Boton"></a>
+                </li>
+                <li>
+                    <strong data-lang-key="app2Nombre"></strong> <img src="https://placehold.co/60x60/90EE90/FFFFFF/png?text=APP+2" alt="Icono de una aplicación genérica" class="app-icon">
+                    <a href="https://tinybop.com/apps/the-human-body" target="_blank" class="btn-recurso" data-lang-key="app2Boton"></a>
+                </li>
+            </ul>
+        </div>
+
+        <div id="perfil" class="seccion-contenido">
+            <h2 data-lang-key="tituloPerfil"></h2>
+            <p data-lang-key="pPerfil1"></p>
+            <div class="perfil-placeholder">
+                <img id="fotoPerfilPreview" src="https://via.placeholder.com/150?text=Tu+Foto" alt="Foto de Perfil" class="foto-perfil">
+                <input type="file" id="uploadFotoPerfil" accept="image/*" style="display: none;">
+                <button onclick="document.getElementById('uploadFotoPerfil').click()" class="btn-recurso" data-lang-key="btnSubirFotoPerfil"></button>
+                <p data-lang-key="notaFotoPerfil"></p>
+                <p><strong data-lang-key="calificacionesTitulo"></strong> <span id="displayCalificacion" data-lang-key="calificacionesPlaceholder"></span></p>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
